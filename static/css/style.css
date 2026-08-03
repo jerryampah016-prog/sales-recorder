@@ -1,0 +1,239 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    background: linear-gradient(135deg, #0066ff, #00c6ff);
+    padding: 18px 30px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 24px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+
+/* Dashboard Container */
+.container {
+    width: 90%;
+    margin: 30px auto;
+}
+
+
+/* Dashboard Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #0066ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/* Forms */
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #0066ff;
+}
+
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg,#0066ff,#00c6ff);
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+
+/* Tables */
+.table-box {
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow-x:auto;
+}
+
+
+table {
+    width:100%;
+    border-collapse:collapse;
+}
+
+
+th {
+    background:#0066ff;
+    color:white;
+    padding:15px;
+}
+
+
+td {
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+
+tr:hover {
+    background:#f1f7ff;
+}
+
+
+/* Alerts */
+.alert {
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.success {
+    background:#d4edda;
+    color:#155724;
+}
+
+.error {
+    background:#f8d7da;
+    color:#721c24;
+}
+
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .navbar {
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .container {
+        width:95%;
+    }
+
+    .card p {
+        font-size:22px;
+    }
+
+}
+
+/* Navigation Buttons */
+.navbar a{
+    padding:8px 14px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+/* Table Action Links */
+td a{
+    text-decoration:none;
+    color:#0066ff;
+    font-weight:bold;
+}
+
+td a:hover{
+    color:#0044aa;
+}
+
+/* Form Buttons */
+.form-box button{
+    width:100%;
+    margin-top:10px;
+}
+
+/* Search Form */
+.form-box form{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.form-box form input{
+    flex:1;
+}
+
+.form-box form button{
+    width:auto;
+}
+
+/* Headings */
+h2{
+    color:#0066ff;
+    margin-bottom:20px;
+}
